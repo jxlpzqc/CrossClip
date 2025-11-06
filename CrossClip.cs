@@ -21,7 +21,7 @@ using System.Drawing.Imaging;
 
 static class Config
 {
-    const int Port = 18573;
+    public const int Port = 18573;
 }
 
 static class CrossClipApp
